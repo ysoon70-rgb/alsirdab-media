@@ -1,0 +1,5 @@
+node_modules
+public/ep_*
+out*.mp4
+*.png
+!public/noise.png
