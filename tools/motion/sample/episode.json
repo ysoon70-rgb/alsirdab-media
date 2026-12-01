@@ -1,10 +1,30 @@
 {
-  "mood": "discovery",
-  "brand": "السرداب",
-  "audio": "test_audio.m4a",
-  "scenes": [
-    {"start": 0, "img": "01.jpg", "kicker": "خيبر", "big": "بلدة مخفية", "cap": "عمرها <b>أربعة آلاف</b> سنة"},
-    {"start": 4, "img": "04.jpg", "kicker": "الاكتشاف", "big": "سور 14.5 كم", "cap": "يحمي <b>وش</b>؟"},
-    {"start": 8, "img": "05.jpg", "kicker": "النهاية", "big": "ما أحد يدري", "cap": "والسرداب لسّى فيه <b>قصص</b>", "final": true}
-  ]
+ "mood": "discovery",
+ "brand": "السرداب",
+ "audio": "test_audio.m4a",
+ "scenes": [
+  {
+   "start": 0,
+   "img": "01.jpg",
+   "kicker": "خيبر",
+   "big": "بلدة مخفية",
+   "cap": "عمرها <b>أربعة آلاف</b> سنة"
+  },
+  {
+   "start": 4,
+   "img": "04.jpg",
+   "kicker": "الاكتشاف",
+   "big": "سور 14.5 كم",
+   "cap": "يحمي <b>وش</b>؟",
+   "type": "turn"
+  },
+  {
+   "start": 8,
+   "img": "05.jpg",
+   "kicker": "النهاية",
+   "big": "ما أحد يدري",
+   "cap": "والسرداب لسّى فيه <b>قصص</b>",
+   "final": true
+  }
+ ]
 }

@@ -57,6 +57,7 @@ const props = {
   audio: localize(ep.audio),
   mood: ep.mood || 'mystery',
   brand: ep.brand || 'السرداب',
+  sfx: ep.sfx !== false,
   scenes: ep.scenes.map((s) => ({...s, img: localize(s.img, true)})),
 };
 
