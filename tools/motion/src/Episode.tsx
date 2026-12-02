@@ -97,7 +97,7 @@ const Background: React.FC<{img: string | null; dur: number; index: number; mood
   let opacity = 1;
   let light = 1; // سطوع: الصورة تطلع من الظلام
   if (type === 'hook') {
-    light = interpolate(frame, [0, 15], [0, 1], {...clamp, easing: EXPO_OUT});
+    light = interpolate(frame, [0, 10], [0.45, 1], {...clamp, easing: EXPO_OUT}); // أول فريم مو أسود: الخطّاف لازم يبان من أول لحظة سحب
   } else if (type === 'turn') {
     opacity = frame < T.turnBlack ? 0 : 1; // قطع حاد بعد السواد
   } else {
