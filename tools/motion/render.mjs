@@ -2,6 +2,7 @@
 // مكتبة تحريك السرداب — تشغيل:
 //   node render.mjs episode.json out.mp4            فيديو كامل
 //   node render.mjs episode.json out.mp4 --stills   صور فحص (4 لقطات) بدون فيديو
+//   --frames=1.6,12,44.5   (مع --stills) لقطات عند ثواني محددة
 // ملف الحلقة: {mood, brand, audio, duration?, scenes:[{start,img,kicker,big,cap,final?}]}
 // مسارات audio وimg نسبية لملف الحلقة أو روابط https.
 import {bundle} from '@remotion/bundler';
@@ -69,7 +70,10 @@ const composition = await selectComposition({serveUrl, id: 'Sirdab', inputProps:
 if (flags.includes('--stills')) {
   const base = outPath.replace(/\.mp4$/, '');
   const total = composition.durationInFrames;
-  const marks = [0.04, 0.33, 0.66, 0.97].map((f) => Math.min(total - 1, Math.round(total * f)));
+  const fArg = flags.find((f) => f.startsWith('--frames='));
+  const marks = fArg
+    ? fArg.slice(9).split(',').map((x) => Math.min(total - 1, Math.round(Number(x) * 30)))
+    : [0.04, 0.33, 0.66, 0.97].map((f) => Math.min(total - 1, Math.round(total * f)));
   for (const [i, frame] of marks.entries()) {
     await renderStill({composition, serveUrl, frame, inputProps: props, output: `${base}_still${i + 1}.png`, browserExecutable});
     console.log(`لقطة ${i + 1}: الفريم ${frame}`);
