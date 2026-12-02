@@ -1,0 +1,11 @@
+{"mood":"mystery","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/06.jpg","kicker":"ألمانيا 1902","big":"هوديني","cap":"ليش فتح قفل <b>داخل محكمة</b>؟"},
+{"start":5.45,"type":"place","img":"img/02.jpg","kicker":"كولونيا","big":"هاري هوديني","cap":"ملك <b>القيود</b>"},
+{"start":12.95,"img":"img/03b.jpg","kicker":"1901","big":"اتهامات في الصحف","cap":"عروض <b>مدبّرة</b>؟"},
+{"start":21.4,"img":"img/05.jpg","kicker":"القضية","big":"هوديني يرد","cap":"قضية <b>تشهير</b>"},
+{"start":29.8,"img":"img/01.jpg","kicker":"فبراير 1902","big":"بداية المحاكمة","cap":"الكلام ما <b>كفى</b>"},
+{"start":36.3,"type":"turn","img":"img/06.jpg","kicker":"التحدي","big":"قفل قدّام المحكمة","cap":"جابه <b>الشرطي</b>"},
+{"start":41.4,"img":"img/07.jpg","kicker":"الاختبار","big":"وقدر يفتحه","cap":"وتحرر من <b>القيود</b>"},
+{"start":46.25,"img":"img/08.jpg","kicker":"الحكم","big":"هوديني يفوز","cap":"والاستئناف <b>يخسر</b>"},
+{"start":51.25,"img":"img/05.jpg","kicker":"بس انتبه","big":"مو دليل كامل","cap":"إن عروضه بدون <b>حيل</b>"},
+{"start":57.7,"type":"end","img":"img/09.jpg","kicker":"هالمرة","big":"القاضي جمهوره","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
