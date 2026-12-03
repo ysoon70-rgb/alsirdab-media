@@ -1,0 +1,15 @@
+{"mood":"fraud","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/02.jpg","kicker":"نيويورك 1902","big":"ما قابلت كارنيجي","cap":"وأخذت ملايين <b>باسمه</b>"},
+{"start":6.49,"type":"place","img":"img/05.jpg","kicker":"1902","big":"كاسي تشادويك","cap":"تطلب من محامي <b>يوصّلها</b>"},
+{"start":15.13,"img":"img/01.jpg","kicker":"بيت أبوها؟","big":"قصر كارنيجي","cap":"من أغنى رجال <b>العالم</b>"},
+{"start":19.72,"img":"img/09.jpg","kicker":"داخل القصر","big":"نص ساعة","cap":"أنا بنت <b>كارنيجي</b>"},
+{"start":27.04,"type":"evidence","img":"img/03b.jpg","kicker":"الإثبات","big":"أوراق بتوقيعه","cap":"بمبالغ <b>ضخمة</b>"},
+{"start":30.87,"img":"img/10.jpg","kicker":"المحامي","big":"الخبر انتشر","cap":"بين <b>المصرفيين</b>"},
+{"start":35.18,"img":"img/04.jpg","kicker":"البنوك","big":"تتسابق","cap":"تقرضها <b>ملايين</b>"},
+{"start":38.66,"img":"img/08.jpg","kicker":"بنك في أوهايو","big":"تشارلز بيكويث","cap":"من فلوس البنك… <b>ومن جيبه</b>"},
+{"start":45.37,"type":"turn","img":"img/01.jpg","kicker":"السؤال","big":"وش سوّت؟","cap":"داخل <b>القصر</b>"},
+{"start":47.25,"type":"evidence","img":"img/06.jpg","kicker":"الحقيقة","big":"سألت عن خادمة","cap":"مدبرة البيت… <b>بس</b>"},
+{"start":50.12,"img":"img/10.jpg","kicker":"نوفمبر 1904","big":"قضية","cap":"وكارنيجي: <b>ما أعرفها</b>"},
+{"start":58.04,"type":"number","img":"img/07.jpg","kicker":"الحكم","big":"10 سنين","cap":"وبنك بيكويث <b>انهار</b>"},
+{"start":62.7,"img":"img/11.jpg","kicker":"نص ساعة","big":"كانت كافية","cap":"يصدّقون أذكى <b>المصرفيين</b>"},
+{"start":68.03,"type":"end","img":"img/02.jpg","kicker":"لو كانت اليوم","big":"بتنجح؟","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
