@@ -1,0 +1,15 @@
+{"mood":"survival","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/01.jpg","kicker":"صحراء مصر 1935","big":"مؤلف الأمير الصغير","cap":"كان بيموت <b>عطش</b>"},
+{"start":5.16,"type":"place","img":"img/02.jpg","kicker":"1935","big":"سانت إكزوبيري","cap":"من باريس <b>لسايغون</b>"},
+{"start":12.39,"type":"number","img":"img/03.jpg","kicker":"الجايزة","big":"150 ألف فرنك","cap":"لأسرع <b>رحلة</b>"},
+{"start":19.94,"img":"img/04.jpg","kicker":"الميكانيكي","big":"أندريه بريفو","cap":"معه <b>واحد</b> بس"},
+{"start":22.9,"type":"evidence","img":"img/01.jpg","kicker":"بعد 20 ساعة","big":"تضرب الأرض","cap":"في الصحراء <b>الغربية</b>"},
+{"start":28.5,"img":"img/05.jpg","kicker":"نجوا الاثنين","big":"وين هم؟","cap":"الخرايط <b>ما تفيد</b>"},
+{"start":33.29,"type":"evidence","img":"img/06.jpg","kicker":"اللي معهم","big":"برتقالة وحدة","cap":"وعنب وترمس <b>قهوة</b>"},
+{"start":39.59,"img":"img/10.jpg","kicker":"يمشون","big":"سراب","cap":"بحيرات <b>ما لها وجود</b>"},
+{"start":44.75,"img":"img/07.jpg","kicker":"اليوم الثالث","big":"وقف العرق","cap":"الماي اللي فيهم <b>خلص</b>"},
+{"start":48.98,"type":"turn","img":"img/11.jpg","kicker":"اليوم الرابع","big":"شي يتحرك","cap":"بالأفق"},
+{"start":52.45,"img":"img/08.jpg","kicker":"المنقذ","big":"بدوي على جمل","cap":"سقاهم ماي… <b>وأنقذهم</b>"},
+{"start":56.37,"img":"img/09b.jpg","kicker":"بعد 8 سنين","big":"الأمير الصغير","cap":"طيار طايح <b>بالصحراء</b>"},
+{"start":63.78,"img":"img/04.jpg","kicker":"قليل يعرفون","big":"الطيار","cap":"كان <b>هو نفسه</b>"},
+{"start":70.12,"type":"end","img":"img/06.jpg","kicker":"الصحراء","big":"تحكي","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
