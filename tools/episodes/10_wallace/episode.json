@@ -1,0 +1,13 @@
+{"mood":"mystery","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/01.jpg","kicker":"ليفربول 1931","big":"شارع ما له وجود","cap":"انحكم عليه <b>بالإعدام</b>"},
+{"start":6.59,"type":"place","img":"img/02.jpg","kicker":"ليفربول، يناير 1931","big":"وليام والاس","cap":"وكيل تأمين <b>هادي</b>"},
+{"start":14.27,"img":"img/03.jpg","kicker":"نادي الشطرنج","big":"ليلة عادية","cap":"في نادي <b>المدينة</b>"},
+{"start":16.59,"img":"img/04.jpg","kicker":"ليلة الاثنين","big":"مكالمة غامضة","cap":"يسمي نفسه <b>كوالترو</b>"},
+{"start":22.99,"type":"evidence","img":"img/06.jpg","kicker":"الموعد","big":"منلوف غاردنز إيست","cap":"بكرة الساعة <b>سبع ونص</b>"},
+{"start":28.23,"type":"number","img":"img/05.jpg","kicker":"البحث","big":"45 دقيقة","cap":"يسأل الناس… <b>وشرطي</b>"},
+{"start":34.51,"type":"evidence","img":"img/10.jpg","kicker":"شمال، جنوب، غرب","big":"إيست؟","cap":"ما لها <b>وجود</b>"},
+{"start":40.43,"img":"img/07.jpg","kicker":"يرجع للبيت","big":"جوليا","cap":"زوجته <b>مقتولة</b>"},
+{"start":45.55,"type":"turn","img":"img/08.jpg","kicker":"الشرطة","big":"400 ياردة","cap":"المكالمة من <b>كابينة</b> قريبة"},
+{"start":56.83,"img":"img/09.jpg","kicker":"أبريل 1931","big":"الإعدام","cap":"المحكمة <b>تدينه</b>"},
+{"start":61.67,"img":"img/11.jpg","kicker":"مايو 1931","big":"الحكم انلغى","cap":"الأدلة ما <b>تكفي</b>"},
+{"start":67.31,"type":"end","img":"img/04.jpg","kicker":"للحين","big":"مين اتصل؟","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
