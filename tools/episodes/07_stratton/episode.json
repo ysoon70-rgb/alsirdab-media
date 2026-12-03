@@ -1,0 +1,17 @@
+{"mood":"crime","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/06.jpg","kicker":"لندن 1905","big":"لبسوا أقنعة","cap":"ونسوا <b>إبهامهم</b>"},
+{"start":6.70,"type":"place","img":"img/02.jpg","kicker":"مارس 1905","big":"ديبتفورد","cap":"جنوب <b>لندن</b>"},
+{"start":11.0,"img":"img/03.jpg","kicker":"دكان دهانات","big":"71 سنة","cap":"صاحبه ساكن فوقه مع <b>زوجته</b>"},
+{"start":16.1,"img":"img/05.jpg","kicker":"صباح يوم اثنين","big":"جريمة قتل","cap":"داخل <b>الدكان</b>"},
+{"start":23.15,"type":"evidence","img":"img/12.jpg","kicker":"على الأرض","big":"قناعين","cap":"مسوّينهم من <b>جوارب</b>"},
+{"start":28.1,"img":"img/04.jpg","kicker":"التحقيق","big":"ولا شاهد","cap":"ولا <b>اعتراف</b>"},
+{"start":30.8,"img":"img/07.jpg","kicker":"سكوتلاند يارد","big":"ملفل ماكناتن","cap":"قلب <b>الصندوق</b>"},
+{"start":35.15,"type":"evidence","img":"img/08.jpg","kicker":"تحت الدرج","big":"لطخة صغيرة","cap":"دهنية… <b>تحت الدرج</b>"},
+{"start":39.0,"type":"turn","img":"img/01.jpg","kicker":"الدليل","big":"بصمة إبهام","cap":"علم <b>جديد</b>"},
+{"start":40.9,"type":"number","img":"img/09.jpg","kicker":"قسم البصمات","big":"4 سنين","cap":"عمره <b>أربع سنين</b> بس"},
+{"start":46.35,"img":"img/03.jpg","kicker":"الأخوين ستراتون","big":"ألفريد وألبرت","cap":"أخذوا <b>بصماتهم</b>"},
+{"start":51.0,"type":"evidence","img":"img/08.jpg","kicker":"المطابقة","big":"طابقت","cap":"إبهام ألفريد <b>اليمين</b>"},
+{"start":54.1,"img":"img/10.jpg","kicker":"المحكمة","big":"خبير الدفاع","cap":"يشهد للي <b>يدفع أكثر</b>"},
+{"start":60.75,"img":"img/11.jpg","kicker":"المحلفين","big":"صدّقوا اللطخة","cap":"اللطخة <b>الصغيرة</b>"},
+{"start":63.8,"img":"img/04.jpg","kicker":"مايو 1905","big":"أول إدانة","cap":"بجريمة قتل… <b>بالبصمات</b>"},
+{"start":71.65,"type":"end","img":"img/01.jpg","kicker":"من يومها","big":"كل مجرم","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
