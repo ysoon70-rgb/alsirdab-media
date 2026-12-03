@@ -1,0 +1,17 @@
+{"mood":"spy","brand":"السرداب","audio":"mix.m4a","scenes":[
+{"start":0,"type":"hook","img":"img/03.jpg","kicker":"بروكلين 1953","big":"خمس سنتات","cap":"طيّحت <b>شبكة تجسس</b>"},
+{"start":5.3,"type":"place","img":"img/02.jpg","kicker":"صيف 1953","big":"بروكلين","cap":"بائع جرايد ياخذ <b>فكّة</b>"},
+{"start":11.73,"img":"img/01b.jpg","kicker":"عملة وحدة","big":"صوتها غريب","cap":"وأخف من <b>غيرها</b>"},
+{"start":13.73,"type":"evidence","img":"img/03.jpg","kicker":"طاحت من يده","big":"انفتحت نصين","cap":"العملة <b>مجوّفة</b>"},
+{"start":17.55,"type":"evidence","img":"img/04.jpg","kicker":"جوّاها","big":"صورة صغيرة","cap":"كلها <b>أرقام</b>"},
+{"start":20.15,"type":"number","img":"img/05.jpg","kicker":"إف بي آي","big":"4 سنين","cap":"وما <b>فكّوها</b>"},
+{"start":24.63,"type":"place","img":"img/06.jpg","kicker":"باريس 1957","big":"السفارة الأمريكية","cap":"رجل يدق <b>الباب</b>"},
+{"start":31.26,"img":"img/04.jpg","kicker":"جاسوس سوفيتي","big":"رينو هايهانين","cap":"موسكو تبيه <b>يرجع</b>"},
+{"start":36.93,"type":"evidence","img":"img/03.jpg","kicker":"الاعتراف","big":"عملات مجوّفة","cap":"فيها <b>رسايلهم</b>"},
+{"start":40.59,"type":"turn","img":"img/05.jpg","kicker":"انفكت الشفرة","big":"الرسالة","cap":"ترحيب من موسكو… <b>له هو</b>"},
+{"start":44.81,"img":"img/07b.jpg","kicker":"رئيسه","big":"رودولف أبل","cap":"مصوّر <b>هادي</b> في بروكلين"},
+{"start":49.06,"img":"img/08.jpg","kicker":"المحكمة","big":"الإعدام؟","cap":"محاميه قال: خلّوه <b>حي</b>"},
+{"start":55.85,"img":"img/09.jpg","kicker":"1960","big":"طيار أمريكي","cap":"طاحت طيارته فوق <b>السوفييت</b>"},
+{"start":62.32,"img":"img/10.jpg","kicker":"برلين 1962","big":"على الجسر","cap":"تبادلوا <b>الاثنين</b>"},
+{"start":65.1,"img":"img/11.jpg","kicker":"هوليوود","big":"جسر الجواسيس","cap":"فيلم <b>توم هانكس</b>"},
+{"start":68.7,"type":"end","img":"img/01b.jpg","kicker":"كل هذا","big":"من فكّة","cap":"والسرداب لسّى فيه <b>قصص</b>","final":true}]}
