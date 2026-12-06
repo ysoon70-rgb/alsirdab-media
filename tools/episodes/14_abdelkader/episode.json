@@ -1,0 +1,14 @@
+{"mood": "success", "brand": "السرداب", "audio": "mix.m4a", "scenes": [
+{"start": 0, "type": "hook", "img": "img/c1.jpg", "kicker": "دمشق، 1860", "big": "حارب فرنسا…", "cap": "وفتح بيته لـ<b>موظفين قنصليتها</b>"},
+{"start": 7.14, "type": "evidence", "img": "img/c2c.jpg", "kicker": "الجزائر، 1832—1847", "big": "الأمير عبدالقادر", "cap": "قاوم الاحتلال <b>سنين</b>"},
+{"start": 16.53, "type": "number", "img": "img/u_bars.jpg", "kicker": "1847 — 1852", "big": "5 سنين", "cap": "سجن… ثم <b>المنفى</b>"},
+{"start": 22.44, "type": "place", "img": "img/c4.jpg", "kicker": "يوليو 1860", "big": "دمشق", "cap": "الحي المسيحي <b>يحترق</b>"},
+{"start": 31.73, "type": "turn", "img": "img/u5.jpg", "kicker": "الحارات", "big": "وهنا يتحرك", "cap": "رجاله في <b>الحارات</b>"},
+{"start": 37.73, "img": "img/u3.jpg", "kicker": "باب باب", "big": "يدقون الأبواب", "cap": "ويجيبون العوائل <b>لبيته</b>"},
+{"start": 43.80, "type": "evidence", "img": "img/c6.jpg", "kicker": "أول من وصل", "big": "قنصلية فرنسا", "cap": "الدولة اللي <b>سجنته</b>"},
+{"start": 50.94, "img": "img/u_court.jpg", "kicker": "وبعدهم", "big": "بعثات أوروبية", "cap": "والبيت <b>يمتلي</b>"},
+{"start": 56.73, "img": "img/u7.jpg", "kicker": "كم واحد نجا؟", "big": "آلاف", "cap": "المصادر تختلف في <b>الرقم</b>"},
+{"start": 62.00, "img": "img/c1.jpg", "kicker": "الخبر وصل العالم", "big": "مسدسين", "cap": "هدية من <b>لينكن</b>"},
+{"start": 69.65, "type": "place", "img": "img/c9.jpg", "kicker": "آيوا، أمريكا", "big": "مدينة القادر", "cap": "على <b>اسمه</b>"},
+{"start": 75.74, "img": "img/c2c.jpg", "kicker": "تخيل", "big": "هو اللي فتح الباب", "cap": "الرجل اللي فرنسا <b>نفته</b>"},
+{"start": 81.04, "type": "end", "img": "img/c1.jpg", "kicker": "الأمير عبدالقادر", "big": "حمل السلاح… وحمى", "cap": "والسرداب لسّى فيه <b>قصص</b>", "final": true}]}
