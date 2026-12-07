@@ -4,3 +4,5 @@ Mix: voice -17.8 LUFS, music -26.7 -> gain -6.1 dB (15 dB under voice), sidechai
 Voice: Ali, eleven_v4, one take, 1117 credits, 76.59s raw; lead 0.08s and hook pause 0.62->0.25 trimmed -> 76.06s. Hook: shock "مكالمة إسعاف" starts 2.4s, sentence ends 3.3s.
 Images: Unsplash pcP1HwNrSLQ, HyTwtsk8XqA, mFcsYcSSiMQ, P75RDoDuhtA, ypl0fNrNb9c, Bd7gNnWJBkU, 9HYakGk27sg. Latin text blurred (ambulance markings, passport text, car plate and badge).
 Render: sirdab-motion 550s, jitter 0.0004 px, 77.57s, 10.5MB.
+
+v2 (Dec 7, Yassin decision): ending line replaced with CTA 'ادخل الحساب… واستمتع بباقي القصص' (new TTS take of the last two lines, 114 credits, spliced at 68.45s), end-scene cap and sting updated. Voice 77.19s, T 78.69, mix -15.0 LUFS, peak -1.5 dBFS. Rendered in two halves (--range) to fit the 580s timeout.

@@ -90,6 +90,10 @@ if (flags.includes('--stills')) {
     inputProps: props,
     browserExecutable,
     concurrency: process.env.CONCURRENCY ? Number(process.env.CONCURRENCY) : null,
+    // --range=FROM,TO (فريمات) لريندر جزء من الحلقة، عشان الحلقات الطويلة تنقسم على أكثر من تشغيل
+    ...(flags.find((f) => f.startsWith('--range='))
+      ? {frameRange: flags.find((f) => f.startsWith('--range=')).slice(8).split(',').map(Number)}
+      : {}),
     onProgress: ({progress}) => {
       const p = Math.round(progress * 100);
       if (p % 10 === 0) process.stdout.write(`\r${p}%`);
