@@ -267,7 +267,7 @@ const Sting: React.FC<{brand: string; mood: string}> = ({brand, mood}) => {
           {brand}
         </div>
         <div style={{height: 6, width: 520 * line, background: m.accent, borderRadius: 3, marginTop: 10, opacity: 0.9}} />
-        <div style={{color: '#e9e2d0', fontWeight: 700, fontSize: 44, marginTop: 34, opacity: line}}>لسّى فيه قصص</div>
+        <div style={{color: '#e9e2d0', fontWeight: 700, fontSize: 44, marginTop: 34, opacity: line}}>ادخل الحساب… واستمتع بالقصص</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
