@@ -1,0 +1,16 @@
+{
+"mood": "crime",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/u1.jpg", "kicker": "الشرقية، التسعينات", "big": "ثلاث مواليد…", "cap": "اختفوا من <b>المستشفى</b>"},
+{"start": 6.50, "type": "place", "img": "img/u2.jpg", "kicker": "بداية التسعينات", "big": "القطيف", "cap": "أم ومولودها… في <b>المستشفى</b>"},
+{"start": 11.60, "type": "evidence", "img": "img/u3.jpg", "kicker": "لبس تمريض", "big": "تاخذ الطفل…", "cap": "<b>وتختفي</b>"},
+{"start": 16.42, "type": "place", "img": "img/u4.jpg", "kicker": "مستشفى الولادة", "big": "الدمام", "cap": "«بغسّل ولدك»… <b>وما ترجع</b>"},
+{"start": 24.88, "type": "number", "img": "img/u5.jpg", "kicker": "بعدها… مولود ثاني يختفي", "big": "3 سنين", "cap": "من مستشفى في <b>الدمام</b>"},
+{"start": 29.60, "type": "evidence", "img": "img/u6b.jpg", "kicker": "3 عوايل", "big": "بلاغات…", "cap": "وسنين <b>بدون أثر</b>"},
+{"start": 40.22, "type": "turn", "img": "img/u7.jpg", "kicker": "2020", "big": "تبي هوية وطنية", "cap": "لشابين… عمرهم قرابة <b>20 سنة</b>"},
+{"start": 48.22, "type": "evidence", "img": "img/u8b.jpg", "kicker": "ادعاؤها", "big": "لقيتهم مرميين", "cap": "<b>وربّيتهم</b>"},
+{"start": 53.06, "type": "end", "img": "img/u7d.jpg", "kicker": "بس الأوراق…", "big": "فيها شي ما يركب", "cap": "الجزء الثاني بكرة… ادخل الحساب <b>لا يفوتك</b>", "final": true}
+]
+}
