@@ -1,0 +1,19 @@
+{
+"mood": "crime",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "خاطفة الدمام، الجزء 2", "big": "طلبت هوية لعيالها", "cap": "وطلعت <b>خاطفتهم</b>"},
+{"start": 5.45, "type": "place", "img": "img/s2b.jpg", "kicker": "أمس وقفنا هنا", "big": "لقيتهم مرميين", "cap": "<b>وربّيتهم</b>"},
+{"start": 10.47, "type": "evidence", "img": "img/s3b.jpg", "kicker": "بلاغات قديمة", "big": "مواليد اختفوا", "cap": "من مستشفيات <b>الشرقية</b>"},
+{"start": 18.07, "type": "evidence", "img": "img/s4.jpg", "kicker": "النيابة", "big": "تحليل DNA", "cap": "هل هم <b>عيالها</b>؟"},
+{"start": 27.89, "type": "turn", "img": "img/s5.jpg", "kicker": "النتيجة", "big": "ولا واحد", "cap": "منهم <b>ولدها</b>"},
+{"start": 31.85, "type": "number", "img": "img/s6.jpg", "kicker": "موسى الخنيزي", "big": "100%", "cap": "تطابق مع <b>أبوه وأمه</b>"},
+{"start": 38.79, "type": "default", "img": "img/s6c.jpg", "kicker": "والثاني", "big": "محمد العماري", "cap": "سنين بأسماء <b>غير أسمائهم</b>"},
+{"start": 45.23, "type": "place", "img": "img/s7.jpg", "kicker": "الثالث: نايف", "big": "القطيف", "cap": "انخطف قبلها <b>بـ 27 سنة</b>"},
+{"start": 52.81, "type": "default", "img": "img/s8.jpg", "kicker": "سبتمبر 2020", "big": "الجزائية بالدمام", "cap": "<b>القتل تعزيراً</b>"},
+{"start": 60.55, "type": "default", "img": "img/s8c.jpg", "kicker": "التهم", "big": "خطف 3 مواليد", "cap": "بانتحال صفة <b>ممرضة</b>"},
+{"start": 67.29, "type": "number", "img": "img/s9.jpg", "kicker": "مايو", "big": "2025", "cap": "انفّذ الحكم <b>فيها وفي شريكها</b>"},
+{"start": 72.67, "type": "end", "img": "img/s10.jpg", "kicker": "طلب هوية واحد", "big": "فضحها", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
