@@ -1,0 +1,22 @@
+{
+"mood": "crime",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "إل تشابو", "big": "نفق طلّعه…", "cap": "وسيارة مسروقة <b>رجّعته</b>"},
+{"start": 6.05, "type": "place", "img": "img/s2.jpg", "kicker": "يوليو 2015", "big": "سجن ألتيبلانو", "cap": "المكسيك، شديد <b>الحراسة</b>"},
+{"start": 12.73, "type": "default", "img": "img/s2c.jpg", "kicker": "خواكين غوزمان", "big": "زعيم سينالوا", "cap": "وهرب قبلها <b>في 2001</b>"},
+{"start": 19.74, "type": "default", "img": "img/s3.jpg", "kicker": "الكاميرا", "big": "عند زاوية الدش", "cap": "وفجأة <b>يختفي</b>"},
+{"start": 24.52, "type": "default", "img": "img/s4.jpg", "kicker": "داخل الزنزانة", "big": "فتحة في الأرض", "cap": "وتحتها <b>نفق</b>"},
+{"start": 27.95, "type": "number", "img": "img/s5.jpg", "kicker": "تحت السجن", "big": "1.5 كيلو", "cap": "ودراجة نارية <b>على سكة</b>"},
+{"start": 34.22, "type": "default", "img": "img/s5b.jpg", "kicker": "آخر النفق", "big": "بيت تحت الإنشاء", "cap": "برا <b>السجن</b>"},
+{"start": 36.92, "type": "default", "img": "img/s6.jpg", "kicker": "البحث عنه", "big": "مطاردة واسعة", "cap": "خلك <b>معي</b>"},
+{"start": 44.21, "type": "turn", "img": "img/s7a.jpg", "kicker": "8 يناير 2016", "big": "لوس موتشيس", "cap": "البحرية <b>تداهم</b> البيت"},
+{"start": 48.80, "type": "default", "img": "img/s7b.jpg", "kicker": "هرب مرة ثانية", "big": "من المجاري", "cap": "تحت <b>الأرض</b>"},
+{"start": 52.97, "type": "default", "img": "img/s7.jpg", "kicker": "يطلع في الشارع", "big": "سيارة مسروقة", "cap": "بس هالمرة <b>ما كمّل</b>"},
+{"start": 58.58, "type": "default", "img": "img/s8.jpg", "kicker": "على الطريق", "big": "الشرطة وقّفته", "cap": "وهو <b>داخلها</b>"},
+{"start": 62.08, "type": "place", "img": "img/s9.jpg", "kicker": "يناير 2017", "big": "تسليم لأمريكا", "cap": "من <b>المكسيك</b>"},
+{"start": 65.46, "type": "number", "img": "img/s10.jpg", "kicker": "الحكم، يوليو 2019", "big": "30 سنة", "cap": "فوق <b>المؤبد</b>"},
+{"start": 70.24, "type": "end", "img": "img/s11.jpg", "kicker": "نجا تحت الأرض مرتين", "big": "وطاح فوقها", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
