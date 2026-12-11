@@ -1,0 +1,18 @@
+{
+"mood": "success",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "إيلون ماسك", "big": "عزلوه من شركته", "cap": "وهو في <b>شهر العسل</b>"},
+{"start": 6.91, "type": "place", "img": "img/s2.jpg", "kicker": "مارس 2000", "big": "اندماج شركتين", "cap": "إكس دوت كوم <b>وكونفينيتي</b>"},
+{"start": 13.31, "type": "default", "img": "img/s2b.jpg", "kicker": "مايو 2000", "big": "ماسك رئيس تنفيذي", "cap": "للشركة اللي صارت <b>باي بال</b>"},
+{"start": 19.71, "type": "default", "img": "img/s3.jpg", "kicker": "سبتمبر 2000", "big": "شهر عسل متأخر", "cap": "وش صار <b>بغيابه</b>؟"},
+{"start": 29.85, "type": "default", "img": "img/s4.jpg", "kicker": "قرار المجلس", "big": "رئيس جديد", "cap": "بيتر ثيل <b>مكانه</b>"},
+{"start": 33.31, "type": "place", "img": "img/s5.jpg", "kicker": "بعدها بأشهر", "big": "رحلة أفريقيا", "cap": "ورجع <b>مريض</b>"},
+{"start": 35.79, "type": "default", "img": "img/s6.jpg", "kicker": "بحسب روايته وسيرته", "big": "ملاريا شديدة", "cap": "خسر المنصب… وكاد يخسر <b>حياته</b>"},
+{"start": 44.73, "type": "turn", "img": "img/s7.jpg", "kicker": "المنعطف", "big": "ما خسر حصته", "cap": "في <b>الشركة</b>"},
+{"start": 49.23, "type": "number", "img": "img/s8.jpg", "kicker": "صفقة 2002", "big": "1.5 مليار دولار", "cap": "إي باي تشتري <b>باي بال</b>"},
+{"start": 56.67, "type": "default", "img": "img/s9.jpg", "kicker": "من فلوس باي بال", "big": "سبيس إكس وتسلا", "cap": "بدأت <b>من هنا</b>"},
+{"start": 62.91, "type": "end", "img": "img/s10.jpg", "kicker": "المنصب راح", "big": "والحصة بقت", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
