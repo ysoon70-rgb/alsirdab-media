@@ -1,0 +1,17 @@
+{
+"mood": "discovery",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "منسا موسى", "big": "كرمه رخّص الذهب", "cap": "في <b>القاهرة</b>"},
+{"start": 6.34, "type": "place", "img": "img/s2.jpg", "kicker": "1324م", "big": "في طريقه لمكة", "cap": "سلطان <b>مالي</b> المسلم"},
+{"start": 15.78, "type": "place", "img": "img/s3.jpg", "kicker": "القاهرة", "big": "سلطنة المماليك", "cap": "عهد الناصر <b>محمد بن قلاوون</b>"},
+{"start": 22.41, "type": "default", "img": "img/s4.jpg", "kicker": "رواية العمري", "big": "رفض يقبّل الأرض", "cap": "سجوده <b>لله</b>"},
+{"start": 33.52, "type": "default", "img": "img/s5.jpg", "kicker": "صدقات وهدايا", "big": "ذهب للناس", "cap": "على أهل <b>القاهرة</b>"},
+{"start": 38.18, "type": "turn", "img": "img/s6.jpg", "kicker": "بحسب العمري", "big": "رخص نحو 12 سنة", "cap": "الذهب <b>رخص</b>"},
+{"start": 46.02, "type": "default", "img": "img/s7.jpg", "kicker": "الكشف", "big": "خلصت فلوسه", "cap": "واستدان من <b>تجار القاهرة</b>"},
+{"start": 53.07, "type": "place", "img": "img/s8.jpg", "kicker": "تمبكتو", "big": "عمران وعلم", "cap": "بعد <b>عودته</b>"},
+{"start": 56.51, "type": "evidence", "img": "img/s9.jpg", "kicker": "أطلس 1375", "big": "في يده قطعة ذهب", "cap": "رسموه في <b>أطلس أوروبي</b>"},
+{"start": 61.87, "type": "end", "img": "img/s10.jpg", "kicker": "طلع يحج", "big": "وبقت سيرته 700 سنة", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
