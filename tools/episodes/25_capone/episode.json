@@ -1,0 +1,17 @@
+{
+"mood": "mystery",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "بث مباشر 1986", "big": "قبو منسوب لكابوني", "cap": "30 مليون <b>يتفرجون</b>"},
+{"start": 7.76, "type": "place", "img": "img/s2.jpg", "kicker": "شيكاغو", "big": "فندق ليكسينغتون", "cap": "المقر <b>السابق</b>"},
+{"start": 19.57, "type": "evidence", "img": "img/s3.jpg", "kicker": "المذيع", "big": "خسر شغله", "cap": "قبلها <b>بأشهر</b>"},
+{"start": 26.04, "type": "evidence", "img": "img/s4.jpg", "kicker": "حضور رسمي", "big": "ضرايب وشرطة", "cap": "لو طلعت <b>فلوس</b>"},
+{"start": 36.93, "type": "turn", "img": "img/s5.jpg", "kicker": "لحظة الفتح", "big": "الجدار ينكسر", "cap": "قدام <b>الكاميرات</b>"},
+{"start": 41.88, "type": "evidence", "img": "img/s6.jpg", "kicker": "الكشف", "big": "زجاجات فاضية", "cap": "تراب <b>وحطام</b>"},
+{"start": 46.29, "type": "default", "img": "img/s7.jpg", "kicker": "بعد البث", "big": "مسيرته انتهت؟", "cap": "برنامج يومي <b>سنين</b>"},
+{"start": 53.10, "type": "default", "img": "img/s8.jpg", "kicker": "أكتوبر 1931", "big": "التهرب الضريبي", "cap": "مو <b>القتل</b>"},
+{"start": 64.14, "type": "number", "img": "img/s9.jpg", "kicker": "الحكم", "big": "11 سنة", "cap": "وغرامة <b>50 ألف دولار</b>"},
+{"start": 69.10, "type": "end", "img": "img/s10.jpg", "kicker": "الضرايب وصلته", "big": "قبلهم بـ 55 سنة", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
