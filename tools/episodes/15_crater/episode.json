@@ -1,0 +1,19 @@
+{
+"mood": "mystery",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/drawer.jpg", "kicker": "يناير 1931", "big": "آلاف الدولارات", "cap": "في درج <b>فاضي</b>"},
+{"start": 5.95, "type": "place", "img": "img/night_b.jpg", "kicker": "1930", "big": "نيويورك", "cap": "6 <b>أغسطس</b>"},
+{"start": 9.53, "type": "evidence", "img": "img/portrait_crop.jpg", "kicker": "القاضي", "big": "جوزيف كريتر", "cap": "عمره <b>41</b>"},
+{"start": 12.69, "type": "default", "img": "img/portrait_big.jpg", "kicker": "أبريل 1930", "big": "عيّنه روزفلت", "cap": "في المحكمة <b>العليا</b>"},
+{"start": 18.13, "type": "number", "img": "img/drawer_low.jpg", "kicker": "صباح اليوم نفسه", "big": "5150 دولار", "cap": "وملفات في <b>شنط مقفلة</b>"},
+{"start": 28.0, "type": "default", "img": "img/walker_b.jpg", "kicker": "شارع 45 غرب", "big": "آخر عشا", "cap": "بعد الساعة <b>تسع</b>… مشى"},
+{"start": 36.41, "type": "default", "img": "img/night_b.jpg", "kicker": "6 أغسطس", "big": "وما أحد شافه", "cap": "بعدها <b>أبد</b>"},
+{"start": 38.5, "type": "evidence", "img": "img/poster_blur.jpg", "kicker": "سبتمبر 1930", "big": "أكثر رجل مفقود", "cap": "في <b>نيويورك</b>"},
+{"start": 45.12, "type": "default", "img": "img/portrait_big.jpg", "kicker": "نفس الصيف", "big": "تحقيق فساد", "cap": "في <b>المدينة</b>"},
+{"start": 55.61, "type": "turn", "img": "img/drawer_top.jpg", "kicker": "يناير 1931", "big": "الدرج نفسه", "cap": "اللي فتشته <b>الشرطة</b>"},
+{"start": 63.98, "type": "number", "img": "img/drawer_gold.jpg", "kicker": "أكثر من", "big": "6000 دولار", "cap": "بوالص تأمين… وقائمة <b>مديونين</b>"},
+{"start": 74.73, "type": "end", "img": "img/poster_blur.jpg", "kicker": "1939 — 1979", "big": "ما أحد يعرف", "cap": "ادخل الحساب… واستمتع <b>بالقصص</b>", "final": true}
+]
+}
