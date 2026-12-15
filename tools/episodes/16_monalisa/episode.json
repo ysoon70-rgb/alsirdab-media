@@ -1,0 +1,96 @@
+{
+"mood": "fraud",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{
+"start": 0,
+"type": "hook",
+"img": "img/monalisa.jpg",
+"kicker": "باريس 1911",
+"big": "بيكاسو",
+"cap": "انجاب للتحقيق بسرقة <b>الموناليزا</b>"
+},
+{
+"start": 5.16,
+"type": "place",
+"img": "img/gallery.jpg",
+"kicker": "21 أغسطس 1911",
+"big": "باريس",
+"cap": "الموناليزا تختفي من <b>اللوفر</b>"
+},
+{
+"start": 11.7,
+"type": "evidence",
+"img": "img/wall.jpg",
+"kicker": "ما أحد انتبه",
+"big": "إلا ثاني يوم",
+"cap": "والناس تتزاحم تشوف <b>جدار فاضي</b>"
+},
+{
+"start": 20.45,
+"type": "default",
+"img": "img/statue.jpg",
+"kicker": "خيط غريب",
+"big": "تماثيل مسروقة",
+"cap": "من <b>اللوفر</b> قبلها"
+},
+{
+"start": 28.58,
+"type": "default",
+"img": "img/brushes.jpg",
+"kicker": "رسام شاب",
+"big": "بابلو بيكاسو",
+"cap": "وعنده تمثالين من <b>اللوفر</b>"
+},
+{
+"start": 34.94,
+"type": "default",
+"img": "img/paris.jpg",
+"kicker": "سبتمبر 1911",
+"big": "قدام المحقق",
+"cap": "بيكاسو وأبولينير… على <b>المحك</b>"
+},
+{
+"start": 44.7,
+"type": "default",
+"img": "img/gallery.jpg",
+"kicker": "خلك معي",
+"big": "كل ليلة 9م",
+"cap": "قصة حقيقية من <b>السرداب</b>"
+},
+{
+"start": 48.92,
+"type": "turn",
+"img": "img/crates.jpg",
+"kicker": "1911 — 1913",
+"big": "وين اللوحة؟",
+"cap": "أكثر من سنتين في <b>صندوق خشب</b>"
+},
+{
+"start": 55.62,
+"type": "evidence",
+"img": "img/peruggia.jpg",
+"kicker": "السارق",
+"big": "فينتشنزو بيروجا",
+"cap": "كان يركّب <b>زجاج اللوفر</b>"
+},
+{
+"start": 66.72,
+"type": "place",
+"img": "img/florence.jpg",
+"kicker": "ديسمبر 1913",
+"big": "فلورنسا",
+"cap": "التاجر جاب <b>الشرطة</b>"
+},
+{
+"start": 75.76,
+"type": "end",
+"img": "img/monalisa.jpg",
+"kicker": "الموناليزا رجعت",
+"big": "عبقري انشك فيه",
+"cap": "ادخل الحساب… واستمتع <b>بالقصص</b>",
+"final": true
+}
+]
+}
