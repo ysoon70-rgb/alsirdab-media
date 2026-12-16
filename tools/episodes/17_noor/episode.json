@@ -1,0 +1,20 @@
+{
+"mood": "spy",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/harp.jpg", "kicker": "باريس 1943", "big": "عازفة هارب", "cap": "صارت آخر صوت <b>لبريطانيا</b>"},
+{"start": 6.65, "type": "place", "img": "img/mysore.jpg", "kicker": "1914 — 1944", "big": "نور عناية خان", "cap": "من نسل <b>السلطان تيبو</b>"},
+{"start": 16.83, "type": "evidence", "img": "img/radio.jpg", "kicker": "الحرب العالمية الثانية", "big": "مشغّلة لاسلكي", "cap": "مع الاستخبارات <b>البريطانية</b>"},
+{"start": 22.55, "type": "place", "img": "img/plane.jpg", "kicker": "16 يونيو 1943", "big": "فرنسا المحتلة", "cap": "طيارة صغيرة <b>تنزّلها</b> بالليل"},
+{"start": 28.55, "type": "default", "img": "img/paris.jpg", "kicker": "بعد أيام", "big": "الشبكة تطيح", "cap": "واحد ورا <b>الثاني</b>"},
+{"start": 32.48, "type": "number", "img": "img/lantern.jpg", "kicker": "باريس", "big": "1", "cap": "آخر مشغّلة لاسلكي <b>باقية</b>"},
+{"start": 39.63, "type": "default", "img": "img/paris.jpg", "kicker": "خلك معي", "big": "كل ليلة 9م", "cap": "قصة حقيقية ما انحكت <b>بالعربي</b>"},
+{"start": 44.67, "type": "turn", "img": "img/radio.jpg", "kicker": "13 أكتوبر 1943", "big": "تنمسك", "cap": "والتفصيل اللي قلب كل شي: <b>دفتر</b>"},
+{"start": 50.58, "type": "evidence", "img": "img/notebook.jpg", "kicker": "الدفتر", "big": "رسائلها كلها", "cap": "والألمان يرسلون <b>باسمها</b>"},
+{"start": 57.52, "type": "number", "img": "img/bars.jpg", "kicker": "ألمانيا", "big": "10 شهور", "cap": "مقيدة… وما <b>أعطتهم شي</b>"},
+{"start": 64.0, "type": "place", "img": "img/candle.jpg", "kicker": "13 سبتمبر 1944", "big": "داخاو", "cap": "آخر كلمة، كما <b>تقول الروايات</b>: حرية"},
+{"start": 73.2, "type": "default", "img": "img/medal.jpg", "kicker": "بعد الحرب", "big": "صليب جورج", "cap": "من أعلى <b>أوسمة</b> بريطانيا"},
+{"start": 77.43, "type": "end", "img": "img/harp.jpg", "kicker": "نور عناية خان", "big": "ما قالت لهم كلمة", "cap": "ادخل الحساب… واستمتع <b>بالقصص</b>", "final": true}
+]
+}
