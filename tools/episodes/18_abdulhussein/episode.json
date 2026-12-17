@@ -1,0 +1,20 @@
+{
+"mood": "success",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/s1.jpg", "kicker": "الكويت، 1992", "big": "عبدالحسين عبدالرضا", "cap": "رصاصة… على بعد <b>سنتيمترات</b>"},
+{"start": 6.98, "type": "place", "img": "img/towers.jpg", "kicker": "1992", "big": "الكويت", "cap": "جرح الغزو ما <b>برد</b>"},
+{"start": 12.11, "type": "default", "img": "img/spot.jpg", "kicker": "عبدالحسين", "big": "اللي ضحّك الخليج", "cap": "يلبس شخصية <b>صدام</b>"},
+{"start": 20.43, "type": "place", "img": "img/theatre.jpg", "kicker": "سيف العرب", "big": "مسرح الدسمة", "cap": "القاعة كل ليلة <b>مليانة</b>"},
+{"start": 25.79, "type": "default", "img": "img/spot.jpg", "kicker": "على الخشبة", "big": "الضحك سلاح", "cap": "والدور هذا <b>له ثمن</b>"},
+{"start": 35.55, "type": "default", "img": "img/theatre.jpg", "kicker": "السرداب", "big": "كل ليلة تسعة", "cap": "قصة <b>حقيقية</b>"},
+{"start": 40.03, "type": "default", "img": "img/car.jpg", "kicker": "يوم من أيام العرض", "big": "طالع بسيارته", "cap": "رايح <b>للمسرح</b>"},
+{"start": 44.15, "type": "turn", "img": "img/s1.jpg", "kicker": "وفجأة", "big": "رصاص", "cap": "على <b>السيارة</b>"},
+{"start": 46.86, "type": "evidence", "img": "img/s1_close.jpg", "kicker": "رواية ولده", "big": "سنتيمترات", "cap": "من <b>راسه</b>"},
+{"start": 52.25, "type": "default", "img": "img/spot.jpg", "kicker": "نجا", "big": "بأعجوبة", "cap": "والرصاصة <b>ما وصلت</b>"},
+{"start": 58.31, "type": "default", "img": "img/s1_dark.jpg", "kicker": "مين أطلق؟", "big": "صدام؟ قناص؟ متشددين؟", "cap": "وما فيه <b>حكم</b> يحسمها"},
+{"start": 69.33, "type": "place", "img": "img/riyadh.jpg", "kicker": "قرابة 30 سنة", "big": "الرياض", "cap": "السيارة نفسها <b>شاهد</b>"},
+{"start": 77.88, "type": "end", "img": "img/theatre.jpg", "kicker": "عبدالحسين عبدالرضا", "big": "دفع الثمن برا المسرح", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>", "final": true}
+]
+}
