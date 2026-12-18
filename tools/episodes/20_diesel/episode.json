@@ -1,0 +1,120 @@
+{
+"mood": "mystery",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{
+"start": 0,
+"type": "hook",
+"img": "img/deck.jpg",
+"kicker": "29 سبتمبر 1913",
+"big": "ديزل",
+"cap": "اختفى من سفينة <b>بالليل</b>"
+},
+{
+"start": 5.64,
+"type": "place",
+"img": "img/engine.jpg",
+"kicker": "1858 — 1913",
+"big": "رودولف ديزل",
+"cap": "مخترع <b>المحرك</b>"
+},
+{
+"start": 10.43,
+"type": "place",
+"img": "img/ship.jpg",
+"kicker": "29 سبتمبر 1913",
+"big": "السفينة دريسدن",
+"cap": "من أنتويرب إلى <b>بريطانيا</b>"
+},
+{
+"start": 18.27,
+"type": "default",
+"img": "img/bed.jpg",
+"kicker": "قرابة العاشرة",
+"big": "يدخل غرفته",
+"cap": "ويطلب يصحّونه <b>الصبح</b>"
+},
+{
+"start": 23.33,
+"type": "default",
+"img": "img/sea.jpg",
+"kicker": "السرداب",
+"big": "كل ليلة تسعة",
+"cap": "قصة <b>حقيقية</b>"
+},
+{
+"start": 27.61,
+"type": "turn",
+"img": "img/bed.jpg",
+"kicker": "الصبح",
+"big": "الغرفة فاضية",
+"cap": "السرير ما <b>انلمس</b>"
+},
+{
+"start": 33.01,
+"type": "evidence",
+"img": "img/watch.jpg",
+"kicker": "جنب السرير",
+"big": "ساعته",
+"cap": "بمكان <b>يشوفها</b>"
+},
+{
+"start": 35.7,
+"type": "evidence",
+"img": "img/deck.jpg",
+"kicker": "على السطح",
+"big": "قبعة ومعطف",
+"cap": "مطوي <b>بعناية</b>"
+},
+{
+"start": 40.91,
+"type": "place",
+"img": "img/sea.jpg",
+"kicker": "بعد قرابة 10 أيام",
+"big": "البحر",
+"cap": "والأغراض رجعت <b>للبحر</b>"
+},
+{
+"start": 50.17,
+"type": "number",
+"img": "img/case.jpg",
+"kicker": "قبل الرحلة",
+"big": "20000 مارك",
+"cap": "لا تفتحينها إلا <b>الأسبوع الجاي</b>"
+},
+{
+"start": 59.71,
+"type": "evidence",
+"img": "img/diary_b.jpg",
+"kicker": "29 سبتمبر",
+"big": "علامة صليب",
+"cap": "في <b>مذكرته</b>"
+},
+{
+"start": 64.57,
+"type": "default",
+"img": "img/sub.jpg",
+"kicker": "انتحار؟ ولا قتل؟",
+"big": "البحرية البريطانية",
+"cap": "ومحركه في <b>الغواصات</b>"
+},
+{
+"start": 70.95,
+"type": "default",
+"img": "img/ship.jpg",
+"kicker": "للحين",
+"big": "نظريات",
+"cap": "وأغلب اللي كتبوا عنه يرجحون <b>الانتحار</b>"
+},
+{
+"start": 76.6,
+"type": "end",
+"img": "img/deck.jpg",
+"kicker": "رودولف ديزل",
+"big": "ما أحد يعرف كيف انتهى",
+"cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>",
+"final": true
+}
+]
+}
