@@ -1,0 +1,17 @@
+{
+"mood": "success",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/stocks.jpg", "kicker": "أبل", "big": "ستيف جوبز", "cap": "باع مليون ونص سهم… وخلّى <b>واحد</b>"},
+{"start": 7.23, "type": "place", "img": "img/board.jpg", "kicker": "مايو 1985", "big": "مجلس أبل", "cap": "يجرّده من <b>صلاحياته</b>"},
+{"start": 16.46, "type": "evidence", "img": "img/papers.jpg", "kicker": "سبتمبر 1985", "big": "استقالة", "cap": "من الشركة اللي <b>أسسها</b>"},
+{"start": 21.02, "type": "default", "img": "img/computer.jpg", "kicker": "بعد الخروج", "big": "شركة نكست", "cap": "بداية <b>جديدة</b>"},
+{"start": 24.22, "type": "place", "img": "img/studio.jpg", "kicker": "1986", "big": "بيكسار", "cap": "القسم اللي صار <b>استوديو</b>"},
+{"start": 33.39, "type": "turn", "img": "img/sign.jpg", "kicker": "بعد نحو 12 سنة", "big": "أبل تشتري شركته", "cap": "بنحو <b>400 مليون</b> دولار"},
+{"start": 40.22, "type": "number", "img": "img/coins.jpg", "kicker": "من الصفقة", "big": "1.5 مليون سهم", "cap": "يرجع <b>مستشار</b>"},
+{"start": 44.91, "type": "evidence", "img": "img/stocks.jpg", "kicker": "يونيو 1997", "big": "باعها كلها", "cap": "إلا سهم <b>واحد</b>"},
+{"start": 54.19, "type": "default", "img": "img/office.jpg", "kicker": "نفس السنة", "big": "رجع يقودها", "cap": "وتقنية نكست صارت <b>الأساس</b>"},
+{"start": 60.35, "type": "end", "img": "img/corridor.jpg", "kicker": "خلّى سهم واحد", "big": "ورجع للشركة كلها", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>"}
+]
+}
