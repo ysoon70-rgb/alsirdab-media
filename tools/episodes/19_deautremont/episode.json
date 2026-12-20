@@ -1,0 +1,119 @@
+{
+"mood": "crime",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{
+"start": 0,
+"type": "hook",
+"img": "img/pocket.jpg",
+"kicker": "أوريغون، 1923",
+"big": "أفرول منسي",
+"cap": "وفي <b>جيب القلم</b>… دليل"
+},
+{
+"start": 7.0,
+"type": "place",
+"img": "img/tunnelforest.jpg",
+"kicker": "11 أكتوبر 1923",
+"big": "أوريغون",
+"cap": "قطار رقم 13… داخل <b>نفق</b>"
+},
+{
+"start": 15.88,
+"type": "default",
+"img": "img/loco.jpg",
+"kicker": "جبال سيسكيو",
+"big": "ثلاثة إخوان",
+"cap": "يبون عربة <b>البريد</b>"
+},
+{
+"start": 21.08,
+"type": "number",
+"img": "img/tunnel.jpg",
+"kicker": "الخطة خربت",
+"big": "0 دولار",
+"cap": "والإخوان <b>هربوا</b>"
+},
+{
+"start": 27.44,
+"type": "evidence",
+"img": "img/pocket.jpg",
+"kicker": "اللي تركوه",
+"big": "مسدس، مفجّر…",
+"cap": "<b>وأفرول</b>"
+},
+{
+"start": 32.0,
+"type": "place",
+"img": "img/logs.jpg",
+"kicker": "جامعة بيركلي",
+"big": "إدوارد هاينريش",
+"cap": "شاب أعسر… <b>حطاب</b>"
+},
+{
+"start": 43.08,
+"type": "default",
+"img": "img/tunnelforest.jpg",
+"kicker": "خلك معي",
+"big": "كل ليلة 9م",
+"cap": "قصة حقيقية <b>ما انحكت بالعربي</b>"
+},
+{
+"start": 47.96,
+"type": "turn",
+"img": "img/gate.jpg",
+"kicker": "وبعدين",
+"big": "الشي الأهم",
+"cap": "في <b>الأفرول</b>"
+},
+{
+"start": 50.9,
+"type": "evidence",
+"img": "img/paper.jpg",
+"kicker": "جيب القلم",
+"big": "إيصال بريد مسجّل",
+"cap": "يوصل <b>لواحد منهم</b>"
+},
+{
+"start": 57.95,
+"type": "number",
+"img": "img/tunnelforest.jpg",
+"kicker": "1923 — 1927",
+"big": "2 مليون ملصق",
+"cap": "<b>بست لغات</b>"
+},
+{
+"start": 64.96,
+"type": "place",
+"img": "img/shed.jpg",
+"kicker": "1927",
+"big": "الفلبين",
+"cap": "جندي يتعرف على <b>هيو</b>"
+},
+{
+"start": 73.16,
+"type": "place",
+"img": "img/loco.jpg",
+"kicker": "بعدها بشهور",
+"big": "أوهايو",
+"cap": "التوأم بأسماء <b>مزورة</b>"
+},
+{
+"start": 77.48,
+"type": "default",
+"img": "img/prison.jpg",
+"kicker": "الحكم",
+"big": "سجن مدى الحياة",
+"cap": "على <b>الثلاثة</b>"
+},
+{
+"start": 80.65,
+"type": "end",
+"img": "img/tunnel.jpg",
+"kicker": "ورقة صغيرة",
+"big": "لحقتهم أربع سنين",
+"cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>"
+}
+]
+}
