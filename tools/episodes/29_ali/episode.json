@@ -1,0 +1,17 @@
+{
+"mood": "survival",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{"start": 0, "type": "hook", "img": "img/gloves.jpg", "kicker": "بغداد 1990", "big": "محمد علي كلاي", "cap": "راح يفك رهائن… <b>ودواه خلص</b>"},
+{"start": 7.07, "type": "place", "img": "img/kuwait.jpg", "kicker": "نوفمبر 1990", "big": "الكويت محتلة", "cap": "والعراق محتجز <b>مئات الأمريكان</b>"},
+{"start": 14.83, "type": "default", "img": "img/wing.jpg", "kicker": "عمره 48", "big": "معه باركنسون", "cap": "وإدارة بوش <b>معترضة</b>"},
+{"start": 21.85, "type": "place", "img": "img/alley.jpg", "kicker": "بغداد", "big": "صدام خلّاه ينتظر", "cap": "قرابة <b>أسبوع</b>"},
+{"start": 30.27, "type": "default", "img": "img/tower.jpg", "kicker": "كل ليلة 9", "big": "قصة حقيقية", "cap": "من <b>السرداب</b>"},
+{"start": 34.5, "type": "default", "img": "img/pills.jpg", "kicker": "خلص الدوا", "big": "ما يقدر يقوم", "cap": "وبالكاد <b>يتكلم</b>"},
+{"start": 40.59, "type": "turn", "img": "img/hospital.jpg", "kicker": "واللي أنقذه؟", "big": "مستشفى في بغداد", "cap": "عطاه <b>الدوا</b>"},
+{"start": 44.83, "type": "default", "img": "img/chair.jpg", "kicker": "29 نوفمبر 1990", "big": "قابل صدام", "cap": "ووعده بشي <b>واحد</b>"},
+{"start": 51.69, "type": "number", "img": "img/plane.jpg", "kicker": "2 ديسمبر 1990", "big": "15 أمريكي", "cap": "يطلعون من بغداد <b>أحرار</b>"},
+{"start": 59.94, "type": "end", "img": "img/oldgloves.jpg", "kicker": "بدون قفاز", "big": "أكبر جولة فاز فيها", "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>"}
+]
+}
