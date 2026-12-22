@@ -1,0 +1,95 @@
+{
+"mood": "survival",
+"brand": "السرداب",
+"audio": "mix.m4a",
+"scenes": [
+{
+"start": 0,
+"type": "hook",
+"img": "img/ship.jpg",
+"kicker": "1880",
+"big": "ترك قرابة ألف حاج",
+"cap": "وقال إنهم <b>غرقوا</b>"
+},
+{
+"start": 7.63,
+"type": "place",
+"img": "img/steamer.jpg",
+"kicker": "1880",
+"big": "سنغافورة",
+"cap": "سفينة «جدة» وعليها <b>953 حاج</b>"
+},
+{
+"start": 16.1,
+"type": "default",
+"img": "img/storm.jpg",
+"kicker": "القرن الأفريقي",
+"big": "عاصفة",
+"cap": "والموية <b>تدخل</b>"
+},
+{
+"start": 19.15,
+"type": "default",
+"img": "img/engine.jpg",
+"kicker": "غرفة المحرك",
+"big": "الغلايات انخلعت",
+"cap": "والحجاج <b>ينزحون الموية</b>"
+},
+{
+"start": 29.79,
+"type": "turn",
+"img": "img/boat.jpg",
+"kicker": "وبالليل",
+"big": "القبطان ينزل",
+"cap": "ويترك <b>الحجاج</b>"
+},
+{
+"start": 41.23,
+"type": "default",
+"img": "img/wave.jpg",
+"kicker": "عدن",
+"big": "قال: غرقت",
+"cap": "<b>بحجاجها</b>"
+},
+{
+"start": 50.06,
+"type": "default",
+"img": "img/rope.jpg",
+"kicker": "ميناء عدن",
+"big": "سفينة تسحب سفينة",
+"cap": "داخلة <b>ميناء عدن</b>"
+},
+{
+"start": 55.23,
+"type": "default",
+"img": "img/steamer.jpg",
+"kicker": "11 أغسطس 1880",
+"big": "اسمها…",
+"cap": "<b>«جدة»</b>"
+},
+{
+"start": 56.99,
+"type": "default",
+"img": "img/sunset.jpg",
+"kicker": "ميناء عدن",
+"big": "أغلبهم أحياء",
+"cap": "ما <b>تركوا السفينة</b>"
+},
+{
+"start": 64.3,
+"type": "number",
+"img": "img/books.jpg",
+"kicker": "العقوبة",
+"big": "3 سنين",
+"cap": "وقف رخصة، <b>بس</b>"
+},
+{
+"start": 71.31,
+"type": "end",
+"img": "img/ship.jpg",
+"kicker": "سفينة «جدة»",
+"big": "الحجاج ما تركوها",
+"cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>"
+}
+]
+}
