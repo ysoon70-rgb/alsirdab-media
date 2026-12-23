@@ -1,0 +1,104 @@
+{
+ "mood": "fraud",
+ "brand": "السرداب",
+ "audio": "mix.m4a",
+ "scenes": [
+  {
+   "start": 0,
+   "type": "hook",
+   "img": "img/hook.jpg",
+   "kicker": "لندن 1987",
+   "big": "60 مليون؟",
+   "cap": "فضحه <b>جرح صغير</b>"
+  },
+  {
+   "start": 7.95,
+   "type": "place",
+   "img": "img/street.jpg",
+   "kicker": "1987",
+   "big": "نايتسبريدج",
+   "cap": "صناديق <b>الأثرياء</b>"
+  },
+  {
+   "start": 15.07,
+   "type": "default",
+   "img": "img/vault2.jpg",
+   "kicker": "الخزنة",
+   "big": "دخلوا كزباين",
+   "cap": "وطلّعوا <b>مسدسات</b>"
+  },
+  {
+   "start": 22.5,
+   "type": "default",
+   "img": "img/corridor.jpg",
+   "kicker": "من الداخل",
+   "big": "المدير معهم",
+   "cap": "غرقان <b>بالديون</b>"
+  },
+  {
+   "start": 26.35,
+   "type": "number",
+   "img": "img/lockers2.jpg",
+   "kicker": "«مقفل مؤقتاً»",
+   "big": "100 صندوق",
+   "cap": "أكثر من <b>مية</b> انكسرت"
+  },
+  {
+   "start": 33.31,
+   "type": "default",
+   "img": "img/necklace.jpg",
+   "kicker": "الغنيمة",
+   "big": "قرابة 60 مليون",
+   "cap": "مجوهرات، فلوس، <b>ذهب</b>"
+  },
+  {
+   "start": 40.32,
+   "type": "turn",
+   "img": "img/hook.jpg",
+   "kicker": "المنعطف",
+   "big": "الحديد جرح إصبعه",
+   "cap": "وهو يكسر <b>صندوق</b>"
+  },
+  {
+   "start": 43.63,
+   "type": "default",
+   "img": "img/turn.jpg",
+   "kicker": "الدليل",
+   "big": "بصمة بدمه",
+   "cap": "من <b>إصبعه</b>"
+  },
+  {
+   "start": 45.7,
+   "type": "default",
+   "img": "img/car2.jpg",
+   "kicker": "فاليريو فيتشي",
+   "big": "رجع عشان الفيراري",
+   "cap": "وهناك <b>انمسك</b>"
+  },
+  {
+   "start": 54.03,
+   "type": "number",
+   "img": "img/prison2.jpg",
+   "kicker": "أولد بيلي 1989",
+   "big": "22 سنة",
+   "cap": "<b>سجن</b>"
+  },
+  {
+   "start": 56.19,
+   "type": "default",
+   "img": "img/lockers2.jpg",
+   "kicker": "والأغرب",
+   "big": "ما طالبوا بأغراضهم",
+   "cap": "عدد من <b>أصحاب الصناديق</b>"
+  },
+  {
+   "start": 61.31,
+   "type": "end",
+   "img": "img/lock.jpg",
+   "kicker": "صناديق محد طالب فيها",
+   "big": "وش كان فيها؟",
+   "cap": "ادخل الحساب… واستمتع <b>بباقي القصص</b>",
+   "final": true
+  }
+ ]
+}
